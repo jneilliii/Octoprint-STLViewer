@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "STL-Viewer"
-version = "0.4.3"
+version = "0.4.4"
 description = "A plugin to load stl files in viewer."
 authors = [
     { name = "jneilliii", email = "jneilliii+octoprint@gmail.com" },
